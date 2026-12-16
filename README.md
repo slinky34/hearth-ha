@@ -81,3 +81,14 @@ Create the token from your HA profile → Security → Long-lived access tokens.
 - **Releases:** bump `version` in `hearth/config.yaml`, add a matching `## X.Y.Z` section to `hearth/CHANGELOG.md`, and push to `main`. GitHub Actions builds the images, then creates the `vX.Y.Z` tag and release.
 
 Inspired by [Beacon](https://github.com/asachs01/beacon).
+
+## Disclaimer
+
+- **No warranty.** This is a personal hobby project, provided **as is**, without warranty of any kind. You use it at your own risk. I'm not liable for lost data, broken setups, account problems or any other damage that comes from using it (see the license for the full terms). Keep backups.
+- **Unofficial.** Hearth is an independent project. It is not affiliated with, endorsed by or sponsored by Skylight, Home Assistant or Nabu Casa, or any of the services it can show, such as Google, Apple, Microsoft, Mealie, Grocy, Immich, Bar Assistant, TaskMate, AnyList, Todoist, Music Assistant or Fully Kiosk. "Skylight-style" only describes the kind of layout. Those names and any related logos and trademarks belong to their owners and are used here only to describe what the app works with.
+- **Third-party services.** You are responsible for following the terms of service of anything you connect it to, and the laws where you live. Outside services can change or shut off their APIs at any time, which can break features without notice.
+- **Your data.** Hearth runs on your own Home Assistant and doesn't send your data anywhere itself. Features that go through Home Assistant, such as Magic Import (HA's AI Task) or phone notifications, may use cloud services you've set up in Home Assistant, under those services' own terms.
+- **Not a safety device.** Don't rely on Hearth's reminders, timers or alarms for anything where a missed alert could hurt someone, such as medication or cooking safety.
+- **AI-assisted code.** Much of this project was written with the help of AI coding tools (Anthropic's Claude) and then reviewed and tested by me. It can still contain bugs or security problems that a careful human author would have caught, so read the code before you trust it with anything important.
+- **Security.** Please report vulnerabilities privately, as described in [SECURITY.md](SECURITY.md).
+- **Third-party software.** Open-source components this project uses, and their licenses, are listed in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
