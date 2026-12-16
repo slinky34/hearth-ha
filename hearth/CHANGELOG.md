@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.15.15
+- **Readable events in narrow day columns:** in the Week view (and Schedule), long event titles no longer spill over the next event or the time. Each card now keeps its full height, titles wrap between words and stop after three lines with "…", and in narrow columns the people badges sit under the text so the title gets the whole width. Tap an event to see its full title.
+
 ## 0.15.14
 - **Automatic releases:** new versions now publish themselves. When the version number changes, GitHub builds the add-on images and then creates the release. If Home Assistant offers an update in the first couple of minutes and it fails, try again once the build is done. No changes to the app itself.
 
