@@ -86,7 +86,7 @@ Inspired by [Beacon](https://github.com/asachs01/beacon).
 
 This software is provided "as is", without warranty of any kind, as set out in the [license](LICENSE). Use it at your own risk and keep backups of your data.
 
-Hearth is an independent project. It is not affiliated with, endorsed by or sponsored by Skylight, Home Assistant or Nabu Casa, or any of the services it can show, such as Google, Apple, Microsoft, Mealie, Grocy, Immich, Bar Assistant, TaskMate, AnyList, Todoist, Music Assistant or Fully Kiosk. "Skylight-style" only describes the kind of layout. All product names and trademarks are the property of their respective owners and are used only to identify the services Hearth works with.
+Hearth is an independent project and is not affiliated with, endorsed by or sponsored by any of the third-party apps or services it works with. All product names and trademarks are the property of their respective owners.
 
 You are responsible for complying with the terms of service of any service you connect, and with the laws that apply to you. Third-party APIs can change or stop working without notice.
 
